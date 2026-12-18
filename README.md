@@ -169,5 +169,5 @@ cinevault-java/
 Desenvolvido por **Alessandro Moreira**
 
 - **Portfólio:** [alessandromoreira19.vercel.app](https://alessandromoreira19.vercel.app)
-- **Página do Projeto:** [alessandromoreira19.vercel.app/projetos/feitv-java](https://alessandromoreira19.vercel.app/projetos/feitv-java)
+- **Página do Projeto:** [alessandromoreira19.vercel.app/projetos/cinevault-java](https://alessandromoreira19.vercel.app/projetos/cinevault-java)
 - **GitHub:** [@AlessandroMoreira19](https://github.com/AlessandroMoreira19)
